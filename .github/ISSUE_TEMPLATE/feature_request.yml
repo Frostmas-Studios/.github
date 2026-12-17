@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a new block, tool, improvement, or compatibility enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Describe the feature or improvement you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional Context
+      description: Examples, recipes, or version/mod compatibility notes.
