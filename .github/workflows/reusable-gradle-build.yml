@@ -42,7 +42,7 @@ jobs:
           submodules: ${{ inputs.submodules }}
 
       - name: Set up Java ${{ inputs.java_version }}
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: ${{ inputs.java_version == '25' && 'zulu' || 'temurin' }}
           java-version: ${{ inputs.java_version }}
