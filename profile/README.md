@@ -8,18 +8,18 @@ Creators and maintainers of **Buildscape**, **Buildscape Field Notes**, **Frostm
 
 | Project | Description | Target Versions | Loaders |
 | :--- | :--- | :--- | :--- |
-| **Buildscape** | Expansive architectural blocks, decor, vertical slabs/stairs, overlays, hollow logs, pipes, and builder tools | `1.18.2` – `26.4` | Fabric, Forge, NeoForge |
-| **Buildscape Field Notes** | In-game interactive guide, 3D visual sequences, and world-rule documentation for Buildscape | `1.18.2` – `26.4` | Fabric, Forge, NeoForge |
-| **Frostmas** | Winter & festive seasonal blocks, entities, items, and decorative lighting | `1.18.2` – `26.4` | Fabric, Forge, NeoForge |
-| **Firefly** | Ambient fireflies and atmospheric world enhancements | Multi-version | Fabric, Forge, NeoForge |
+| **Buildscape** | Expansive architectural blocks, decor, vertical slabs/stairs, overlays, hollow logs, pipes, and builder tools | `1.18.2` to `26.4` | Fabric, Forge, NeoForge |
+| **Buildscape Field Notes** | In-game interactive guide, 3D visual sequences, and world-rule documentation for Buildscape | `1.18.2` to `26.4` | Fabric, Forge, NeoForge |
+| **Frostmas** | Winter & festive seasonal blocks, entities, items, and decorative lighting | `1.18.2` to `26.4` | Fabric, Forge, NeoForge |
+| **Firefly** | Custom firework shapes and celebratory sky displays | `26.2+` | Fabric, Forge, NeoForge |
 
 ---
 
 ## Maintainers
 
-- **ItzDGA** — Original Creator & Project Lead
-- **KyroXova** — Multi-Version Architecture, Tooling & Maintainer
-- **HoYin1600p** — Core Developer & Maintainer
+- **ItzDGA**: Original Creator & Project Lead
+- **KyroXova**: Core Developer
+- **HoYin1600p**: Core Developer
 
 ---
 
