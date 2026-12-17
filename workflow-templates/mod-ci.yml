@@ -1,0 +1,18 @@
+name: Mod CI
+
+on:
+  push:
+    branches: ["main", "dev/**"]
+  pull_request:
+    branches: ["main", "dev/**"]
+  workflow_dispatch:
+
+jobs:
+  json:
+    uses: Frostmas-Studios/.github/.github/workflows/reusable-json-validate.yml@main
+
+  build:
+    uses: Frostmas-Studios/.github/.github/workflows/reusable-gradle-build.yml@main
+    with:
+      java_version: "21"
+      gradle_tasks: "build"

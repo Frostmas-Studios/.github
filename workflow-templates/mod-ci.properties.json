@@ -1,0 +1,6 @@
+{
+  "name": "Frostmas Studios Mod CI",
+  "description": "Validate JSON assets/datapacks and run Gradle build with retry.",
+  "iconName": "octicon package",
+  "categories": ["Java", "Continuous Integration"]
+}

@@ -1,0 +1,79 @@
+name: Reusable Gradle Build
+
+on:
+  workflow_call:
+    inputs:
+      java_version:
+        description: Java major version
+        required: false
+        type: string
+        default: "21"
+      gradle_tasks:
+        description: Space-separated Gradle tasks to run
+        required: false
+        type: string
+        default: "build"
+      artifact_name:
+        description: Uploaded artifact name
+        required: false
+        type: string
+        default: "mod-jars"
+      artifact_paths:
+        description: Glob paths for artifacts
+        required: false
+        type: string
+        default: |
+          **/build/libs/*.jar
+          !**/build/libs/*-dev.jar
+          !**/build/libs/*-sources.jar
+      submodules:
+        description: Checkout submodules (none, true, recursive)
+        required: false
+        type: string
+        default: "false"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          submodules: ${{ inputs.submodules }}
+
+      - name: Set up Java ${{ inputs.java_version }}
+        uses: actions/setup-java@v4
+        with:
+          distribution: ${{ inputs.java_version == '25' && 'zulu' || 'temurin' }}
+          java-version: ${{ inputs.java_version }}
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@017a9effdb900e5b5b2fddfb590a105619dca3c3 # v4.4.2
+
+      - name: Make Gradle Wrapper Executable
+        run: chmod +x ./gradlew
+
+      - name: Build With Retry
+        run: |
+          for attempt in 1 2 3; do
+            extra_flags=""
+            if [ "$attempt" -gt 1 ]; then
+              extra_flags="--refresh-dependencies"
+            fi
+            if ./gradlew ${{ inputs.gradle_tasks }} $extra_flags --parallel --no-daemon --console=plain; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              delay=$((attempt * 20 + 5))
+              echo "Gradle attempt $attempt failed; retrying in ${delay}s..."
+              sleep "$delay"
+            fi
+          done
+          exit 1
+
+      - name: Upload Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.artifact_name }}
+          path: ${{ inputs.artifact_paths }}
+          if-no-files-found: warn

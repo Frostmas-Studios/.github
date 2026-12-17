@@ -1,0 +1,35 @@
+name: Reusable JSON Validation
+
+on:
+  workflow_call:
+
+jobs:
+  validate-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON Files
+        run: |
+          python3 - << 'EOF'
+          import json
+          from pathlib import Path
+
+          errors = []
+          count = 0
+          for p in sorted(Path(".").rglob("*.json")):
+              parts = set(p.parts)
+              if ".git" in parts or "build" in parts or ".gradle" in parts or "node_modules" in parts:
+                  continue
+              count += 1
+              try:
+                  json.loads(p.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  errors.append(f"{p}: {exc}")
+
+          print(f"Validated {count} JSON file(s).")
+          if errors:
+              print("\n".join(errors))
+              raise SystemExit(1)
+          EOF

@@ -1,0 +1,6 @@
+{
+  "name": "Frostmas Studios JSON Validation",
+  "description": "Validate all resource, datapack, and config JSON files on push and PR.",
+  "iconName": "octicon check-circle",
+  "categories": ["Continuous Integration"]
+}
