@@ -33,7 +33,7 @@ _Waiting for mod repository transfers (`Buildscape`, `Buildscape Field Notes`, `
 <!-- CONTRIBUTORS:START -->
 <table>
   <tr>
-    <td align="center" width="160"><a href="https://github.com/KyroXova"><img src="https://avatars.githubusercontent.com/u/314620997?v=4&s=72" width="64" alt="KyroXova" /><br /><sub><b>KyroXova</b></sub></a><br /><sub>3 commits · Org Infra</sub></td>
+    <td align="center" width="160"><a href="https://github.com/KyroXova"><img src="https://avatars.githubusercontent.com/u/314620997?v=4&s=72" width="64" alt="KyroXova" /><br /><sub><b>KyroXova</b></sub></a><br /><sub>5 commits · Org Infra</sub></td>
   </tr>
 </table>
 <!-- CONTRIBUTORS:END -->
