@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Update Frostmas Studios org profile README with live contributors and milestones."""
+"""Update Frosty Studios org profile README with live contributors and milestones."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-ORG = os.environ.get("ORG_NAME", "Frostmas-Studios")
+ORG = os.environ.get("ORG_NAME", "Frosty-Studios")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 README_PATH = Path(__file__).resolve().parent.parent / "profile" / "README.md"
 
@@ -21,7 +21,7 @@ def api_get(path: str):
     url = f"https://api.github.com{path}"
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "frostmas-org-profile-updater",
+        "User-Agent": "frosty-org-profile-updater",
     }
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"

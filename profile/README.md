@@ -1,4 +1,4 @@
-# Frostmas Studios
+# Frosty Studios
 
 Creators and maintainers of **Buildscape**, **Buildscape Field Notes**, **Frostmas**, **Firefly**, and companion multi-version Minecraft mods.
 
@@ -48,7 +48,7 @@ _Waiting for mod repository transfers (`Buildscape`, `Buildscape Field Notes`, `
 
 ## Community & Support
 
-- **Org Projects & Roadmap:** [Frostmas Studios Projects](https://github.com/orgs/Frostmas-Studios/projects)
+- **Org Projects & Roadmap:** [Frosty Studios Projects](https://github.com/orgs/Frosty-Studios/projects)
 - **Bug Reports & Feature Requests:** Open an issue using the structured templates in the respective mod repository.
 - **Contributing:** See [CONTRIBUTING.md](../CONTRIBUTING.md) for branching, multi-version verification, and pull request guidelines.
 - **Security:** Please report vulnerabilities responsibly via GitHub Security Advisories as outlined in [SECURITY.md](../SECURITY.md).

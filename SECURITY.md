@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in any **Frostmas Studios** repository:
+If you discover a security vulnerability in any **Frosty Studios** repository:
 
 1. **Do not** open a public GitHub issue for unpatched security vulnerabilities.
 2. Submit a private report via the affected repository's **Security → Advisories → Report a vulnerability** tab.

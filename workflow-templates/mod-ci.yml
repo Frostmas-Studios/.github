@@ -9,10 +9,10 @@ on:
 
 jobs:
   json:
-    uses: Frostmas-Studios/.github/.github/workflows/reusable-json-validate.yml@main
+    uses: Frosty-Studios/.github/.github/workflows/reusable-json-validate.yml@main
 
   build:
-    uses: Frostmas-Studios/.github/.github/workflows/reusable-gradle-build.yml@main
+    uses: Frosty-Studios/.github/.github/workflows/reusable-gradle-build.yml@main
     with:
       java_version: "21"
       gradle_tasks: "build"

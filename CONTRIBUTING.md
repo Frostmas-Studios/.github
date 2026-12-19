@@ -1,6 +1,6 @@
-# Contributing to Frostmas Studios
+# Contributing to Frosty Studios
 
-Thank you for contributing to **Frostmas Studios** projects.
+Thank you for contributing to **Frosty Studios** projects.
 
 ## Code of Conduct
 

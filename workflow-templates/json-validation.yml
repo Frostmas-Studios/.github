@@ -7,4 +7,4 @@ on:
 
 jobs:
   json:
-    uses: Frostmas-Studios/.github/.github/workflows/reusable-json-validate.yml@main
+    uses: Frosty-Studios/.github/.github/workflows/reusable-json-validate.yml@main
